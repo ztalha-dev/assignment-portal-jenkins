@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-HOST = os.environ.get("RECEIVER_HOST", "127.0.0.1")
+HOST = os.environ.get("RECEIVER_HOST", "0.0.0.0")
 PORT = int(os.environ.get("RECEIVER_PORT", "5001"))
 TOKEN = os.environ.get("RECEIVER_TOKEN", "")
 DEFAULT_PATH = Path(__file__).resolve().parent.parent / "testreport.json"
